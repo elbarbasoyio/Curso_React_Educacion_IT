@@ -1,0 +1,9 @@
+.Catalogo > .card > .card-body {
+    display: flex;
+    background-color: #689;
+    
+    /* flex-wrap: nowrap; */
+    flex-wrap: wrap;
+
+    justify-content: space-evenly;
+}

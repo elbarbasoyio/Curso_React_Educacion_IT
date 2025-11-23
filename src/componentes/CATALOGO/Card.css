@@ -1,0 +1,10 @@
+.Card {
+    margin: 30px 10px;
+    width: 400px;
+}
+
+.Card img {
+    width: 75%;
+    margin-bottom: 30px;
+    border-radius: 15px;
+}
